@@ -22,14 +22,12 @@ Without a key the examples stop with a message and the backend returns no answer
 
 ## What It Does
 
-A command-line assistant for developers, researchers and specialists. It sends questions to the Pauhu knowledge engine rather than relying on model memory alone. It returns answers on code, standards, law, terminology and translation, with sources and a receipt.
+A command-line assistant for developers, researchers and focuseds. It sends questions to the Pauhu knowledge engine rather than relying on model memory alone. It returns answers on code, standards, law, terminology and translation, with sources and a receipt.
 
 ## Backend Tools It Uses
 
 - `ask`: Questions and sourced answers.
-- `pauhu_code`: Programming questions.
 - `pauhu_search`: Search the knowledge engine.
-- `pauhu_translate`: Translation.
 - `fetch`: Retrieve source material.
 
 ## Example
